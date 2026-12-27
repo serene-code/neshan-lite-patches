@@ -62,8 +62,7 @@ saved places (bookmarks) and other/menu, and the default tab stays map.
    memory; patching on a phone/desktop and transferring the patched APK is
    recommended for low-RAM head units.
 2. Add this repository as a patch source in Morphe Manager/Desktop:
-   `https://github.com/serene-code/neshan-lite-patches` (proposed future
-   repository; it does not exist yet), or download/import a `.mpp` bundle
+   `https://github.com/serene-code/neshan-lite-patches`  or download/import a `.mpp` bundle
    file directly.
 3. Obtain the official Neshan APK for the supported version (for example
    from <https://neshan.org/Neshan.apk>) and select it in Morphe.
